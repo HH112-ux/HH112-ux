@@ -19,6 +19,13 @@ I care about agent systems that ship: clear boundaries, reliable execution, and 
 | **[lesson-platform](https://github.com/HH112-ux/lesson-platform)** | 微服务课程交易与学习平台：outbox 可靠事件与多端支持 | Spring Cloud · Redis · MinIO · Vue |
 | **[campus-psychological-agent](https://github.com/HH112-ux/campus-psychological-agent)** | 校园心理陪伴小程序：SSE、情绪识别、危机转介与加密记忆 | FastAPI · MongoDB · 智谱 GLM |
 
+## 📚 Selected Engineering Notes
+
+- [AgentHub 开发总览手册](https://github.com/HH112-ux/AgentHub/blob/main/开发总览手册.md) — 多智能体平台的分层架构、权限模型、审计留痕与评估口径
+- [lesson-platform 工程方案](https://github.com/HH112-ux/lesson-platform/blob/develop/docs/engineering-plan.md) — 微服务边界、outbox 最终一致性与故障演练设计
+- [Industrial-Application 产品概览](https://github.com/HH112-ux/Industrial-Application/blob/main/docs/PRODUCT-OVERVIEW.md) — 离散制造 MES 的能力地图与明确边界
+- [campus-psychological-agent 危机响应 SOP](https://github.com/HH112-ux/campus-psychological-agent/blob/main/docs/crisis-response-sop.md) — 确定性危机拦截与人工转介流程
+
 ## 🧭 Current Focus
 
 - **AgentHub** — 企业级多智能体平台：Hub-and-Spoke 编排、MCP 双向集成、RAG、人工审批与全链路审计
@@ -34,4 +41,8 @@ I care about agent systems that ship: clear boundaries, reliable execution, and 
 
 ---
 
-Open to thoughtful discussions on Java backend systems and practical AI agents.
+## 📬 Open To
+
+- Java backend / AI agent engineering roles
+- 欢迎交流可落地的 Agent 系统、MCP 集成与后端架构
+- Contact: [1986132486@qq.com](mailto:1986132486@qq.com)
