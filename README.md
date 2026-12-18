@@ -5,6 +5,8 @@
 
 I care about agent systems that ship: clear boundaries, reliable execution, and evidence you can inspect.
 
+🚀 **[打开 AgentHub 产品介绍页](https://hh112-ux.github.io/AgentHub/)** — 产品概览、运行流程与架构演示，纯静态托管在 GitHub Pages。
+
 ---
 
 ## 🚀 Featured Projects
@@ -19,14 +21,16 @@ I care about agent systems that ship: clear boundaries, reliable execution, and 
 
 ## 🧭 Current Focus
 
-- Reliable AI agents · MCP · Evaluation & Observability
-- Java backend architecture and production-ready AI systems
+- **AgentHub** — 企业级多智能体平台：Hub-and-Spoke 编排、MCP 双向集成、RAG、人工审批与全链路审计
+- **little-agent** — 最小可用 Java Agent：工具调用、跨轮记忆与可复现的自动化测试
+- Reliable AI agents · MCP · evaluation & observability · production-ready Java backend systems
 
 ## 🛠 How I Build
 
 - **Runnable first** — quick starts, reproducible tests, and explicit limits
 - **Observable by default** — audit trails, evaluation gates, and clear failure modes
 - **Docs as part of the product** — architecture decisions and runbooks stay in the repo
+- **Honest scope** — mock vs. production boundaries and known limitations stay explicit
 
 ---
 
