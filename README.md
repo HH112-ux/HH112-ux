@@ -5,37 +5,48 @@ I build AI platforms and agent systems that are runnable, testable, and explaina
 
 把复杂系统做成可运行、可测试、可解释的项目；关注能力治理、可靠执行和可验证的工程证据。
 
-🧱 **Latest: [AI Capability Platform v0.3.0](https://github.com/HH112-ux/AI-Capability-Platform/releases/tag/v0.3.0)** — released 2026-12-22 as an open-source AI capability platform: versioned capabilities, durable runs, hybrid RAG with citations, signed IdP revocation sync, and release engineering evidence. 152 Maven tests and 81 contract tests passed; target-environment checks remain with adopters.<br>
-🚀 **[打开 AgentHub 产品介绍页](https://hh112-ux.github.io/AgentHub/)** — 产品概览、运行流程与架构演示，纯静态托管在 GitHub Pages。
+🧱 **Flagship: [AI Capability Platform v0.3.0](https://github.com/HH112-ux/AI-Capability-Platform/releases/tag/v0.3.0)** — open-source AI capability platform, released 2026-12-22.<br>
+🎓 **Flagship: [lesson-platform v0.1.0](https://github.com/HH112-ux/lesson-platform)** — local-runnable course-commerce microservices backend.
 
 ---
 
-## 🚀 Featured Projects
+## 🧱 Core Systems
 
-| Project | What it does | Stack |
+### [AI-Capability-Platform](https://github.com/HH112-ux/AI-Capability-Platform) · `v0.3.0` · Open source
+
+**Open-source AI capability platform（AI 能力中台）for multi-product delivery.**
+
+- **核心能力**：能力版本与应用绑定、持久化 Run、预算账本、租约 Worker、带引用的混合检索、签名 IdP 撤权同步、工具提案审批与评测门禁。
+- **工程证据**：`v0.3.0` 于 2026-12-22 正式开源发布；152 项 Maven 测试、81 项契约测试、WAL/PITR 恢复演练、SBOM 与漏洞门禁。
+- **真实边界**：交付通用代码、本地隔离证据与部署模板；目标 IdP、授权语料、容量、监控和正式签名由部署方在自身环境验收。
+- **Stack & links**：Java 21 · Spring Boot 4.2 · PostgreSQL · Spring AI · [Release notes](https://github.com/HH112-ux/AI-Capability-Platform/releases/tag/v0.3.0) · [Repository](https://github.com/HH112-ux/AI-Capability-Platform)
+
+### [lesson-platform](https://github.com/HH112-ux/lesson-platform) · `v0.1.0` · Local demo
+
+**课程交易与学习微服务后端：用 outbox 解耦交易和权益。**
+
+- **核心链路**：教师建课与审核、下单、模拟支付、权益发放、播放鉴权、退款回收，以及 Web、运营后台和小程序三端。
+- **工程证据**：`entitlement_outbox` 同事务写入、定时中继、指数退避、死信与运营重放；配合故障演练和 pending/failed 指标。
+- **真实边界**：`v0.1.0` 是本地可运行初版；当前使用模拟支付，真实支付宝未完成沙箱验证，`lp-ai-service` 与 UGC 仅为模块骨架。
+- **Stack & links**：Java 17 · Spring Cloud · Redis · MinIO · Vue · [Engineering plan](https://github.com/HH112-ux/lesson-platform/blob/develop/docs/engineering-plan.md) · [Repository](https://github.com/HH112-ux/lesson-platform)
+
+## 🧩 More Projects
+
+| Project | What it adds | Stack |
 | --- | --- | --- |
-| **[AI-Capability-Platform](https://github.com/HH112-ux/AI-Capability-Platform)**<br>`v0.3.0` · Open source | **Open-source AI capability platform** for multi-product delivery: versioned capabilities and app bindings, durable runs, budgets, lease-based workers, hybrid retrieval with citations, IdP revocation sync, tool approvals, and evaluation gates.<br>开源通用 AI 能力平台（AI 中台）：能力版本与应用绑定、持久化 Run、预算账本、租约 Worker、带引用的混合检索、IdP 撤权同步、工具审批与评测门禁 | Java 21 · Spring Boot 4.2 · PostgreSQL · Spring AI |
-| **[AgentHub](https://github.com/HH112-ux/AgentHub)**<br>`v0.1.0` · Open source | **Enterprise multi-agent platform** with Hub-and-Spoke routing, RAG, MCP, human approvals, and end-to-end audit trails.<br>企业级多智能体业务平台：意图路由、RAG、MCP、人工审批与全链路审计 | Java 21 · Spring Boot · AgentScope · Vue 3 |
-| **[little-agent](https://github.com/HH112-ux/little-agent)**<br>`v0.1.0` · Open source | **Minimal Java 21 agent** with a bounded tool loop, SQLite memory, restart reuse, and traceable runs.<br>最小可用 Java Agent：有界工具循环、SQLite 记忆、重启复用与可追踪执行轨迹 | Java 21 · Spring Boot 3.5 · SQLite · Ollama |
-| **[Industrial-Application](https://github.com/HH112-ux/Industrial-Application)**<br>`v1.0.0` · Open source | **Discrete-manufacturing MES** for MQTT telemetry, BOM readiness, versioned processes, work-order state machines, and QC put-away.<br>离散制造 MES：MQTT 接入、BOM 齐套、工艺版本化、工单状态机与质检入库 | Java 17 · Spring Boot 3.3 · MyBatis-Plus · MySQL · Vue |
-| **[lesson-platform](https://github.com/HH112-ux/lesson-platform)**<br>`v0.1.0` · Local demo | **Microservice course-commerce demo** with outbox delivery, retry/dead-letter fault drills, refunds, and web/admin/mini-program clients.<br>微服务课程交易与学习平台：outbox 可靠事件、重试与死信演练、退款闭环及多端；当前使用本地模拟支付 | Java 17 · Spring Cloud · Redis · MinIO · Vue |
-| **[campus-psychological-agent](https://github.com/HH112-ux/campus-psychological-agent)**<br>`v0.1.0` · Source-visible · Pre-launch | **Campus mental-health companion mini-program** with SSE, emotion-aware support, deterministic crisis escalation, and encrypted memory.<br>校园心理陪伴小程序：SSE、情绪识别、确定性危机转介与加密记忆；源码可见、尚未提审上线 | FastAPI · MongoDB · 智谱 GLM |
-
-## 📚 Selected Engineering Notes
-
-- [AI Capability Platform v0.3.0 Release Notes](https://github.com/HH112-ux/AI-Capability-Platform/releases/tag/v0.3.0) — 152 Maven + 81 契约测试、IdP 撤权同步、WAL/PITR、SBOM 与漏洞门禁，以及部署方自验边界
-- [AgentHub 架构设计稿](https://github.com/HH112-ux/AgentHub/blob/main/docs/superpowers/specs/2026-11-20-agenthub-decomposition-design.md) — 多智能体分层架构、权限与审计边界、HITL 流程和契约冻结
-- [lesson-platform 工程方案](https://github.com/HH112-ux/lesson-platform/blob/develop/docs/engineering-plan.md) — 微服务边界、事务 outbox、死信重放与故障演练设计
-- [campus-psychological-agent 危机响应 SOP](https://github.com/HH112-ux/campus-psychological-agent/blob/main/docs/crisis-response-sop.md) — 确定性危机拦截、人工转介、响应 SLA 与隐私红线
+| **[AgentHub](https://github.com/HH112-ux/AgentHub)**<br>`v0.1.0` · Open source | 企业多智能体治理：Hub-and-Spoke 路由、RAG、MCP、人工审批与六类审计。[产品介绍页](https://hh112-ux.github.io/AgentHub/) | Java 21 · Spring Boot · AgentScope · Vue 3 |
+| **[Industrial-Application](https://github.com/HH112-ux/Industrial-Application)**<br>`v1.0.0` · Open source | 离散制造 MES：MQTT 遥测、BOM 齐套、工艺版本化、工单状态机、质检入库与并发控制 | Java 17 · Spring Boot 3.3 · MySQL · Vue |
+| **[little-agent](https://github.com/HH112-ux/little-agent)**<br>`v0.1.0` · Open source | 小而有界的 Agent 循环：工具调用上限、SQLite 记忆、重启复用与可追踪轨迹 | Java 21 · Spring Boot 3.5 · SQLite |
+| **[campus-psychological-agent](https://github.com/HH112-ux/campus-psychological-agent)**<br>`v0.1.0` · Source-visible · Pre-launch | 校园心理陪伴小程序：SSE、情绪识别、确定性危机转介与加密记忆；尚未提审上线 | FastAPI · MongoDB · 智谱 GLM |
 
 ## 🕒 Now
 
 _Last updated: 2026-12-22_
 
-- **AI-Capability-Platform `v0.3.0`** — 正式开源发布：152 项 Maven 测试、81 项契约测试、签名 IdP 撤权同步、备份/PITR 演练、SBOM 与漏洞门禁；目标环境项由部署方自验
-- **AgentHub / little-agent `v0.1.0`** — 已发布初版：前者聚焦受治理的多智能体协作，后者聚焦小而有界、可复现的 Agent 循环
-- **Release hygiene** — 对齐默认分支、Release 与文档口径，并显式保留已知边界：模拟支付、源码可见未上线、部署方自验
-- **Focus** — open-source AI capability platforms · reliable agents · evaluation & observability · production-minded Java backends
+- **AI-Capability-Platform `v0.3.0`** — 稳定开源发布口径，补齐部署示例与可复现演示，持续收集真实使用反馈
+- **lesson-platform `v0.1.0`** — 打磨端到端验收与可复现演示；下一阶段优先接入真实 AI 能力，而不是继续堆模块
+- **Supporting work** — AgentHub、Industrial MES、little-agent 与心屿作为技术广度补充，保持诚实版本边界
+- **Focus** — AI capability platforms · reliable backend systems · evaluation & observability · release-grade evidence
 
 ## 🛠 How I Build
 
